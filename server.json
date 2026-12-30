@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.katanamrp/katana-cloud-inventory",
+  "title": "Katana Cloud Inventory",
+  "description": "Run inventory, orders and production in Katana from any AI assistant.",
+  "version": "1.0.0",
+  "websiteUrl": "https://support.katanamrp.com/en/articles/15502865-katana-mcp-overview",
+  "repository": {
+    "url": "https://github.com/katana-scm/katana-mcp-server",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.katanamrp.com"
+    }
+  ]
+}
