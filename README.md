@@ -87,3 +87,11 @@ Disconnect Katana in your AI client. To stop someone from reconnecting, uncheck 
 - **Found a security issue?** Email [support@katanamrp.com](mailto:support@katanamrp.com). Please don't report it through your assistant.
 
 Please don't post account or business data on GitHub.
+
+## License and trademarks
+
+The contents of this repository are licensed under the [Apache License 2.0](LICENSE), except for the Katana name and logos.
+
+The Katana name and logos, including `assets/logo.png`, are trademarks of Katana Technologies OÜ. They are not licensed under the Apache License and may not be used without permission, except to refer to Katana or to identify this official plugin in its unmodified form.
+
+The license doesn't cover the Katana app or the hosted MCP server. By using the Katana MCP server, you agree to Katana's [Terms of Service](https://katanamrp.com/service-terms/).
